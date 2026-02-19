@@ -13,6 +13,7 @@ RUN pip install --no-cache-dir -r requirements.txt \
     && python -m ipykernel install --user --name python3 --display-name "Python 3"
 
 # Make startup.sh executable
+RUN sed -i 's/\r//' /app/startup_server.sh && chmod +x /app/startup_server.sh
 RUN chmod +x /app/startup_server.sh
 
 # Run startup.sh when container starts

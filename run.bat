@@ -106,7 +106,7 @@ echo Docker services started successfully
 REM Step 5: Poll for Prefect worker to be healthy
 echo.
 echo Waiting for dakota_prefect_worker to be ready...
-set MAX_TRIES=30
+set MAX_TRIES=60
 set /A COUNT=0
 
 :poll_worker
